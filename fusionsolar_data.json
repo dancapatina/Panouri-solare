@@ -1,11 +1,11 @@
 {
-  "actualizat": "2026-12-02 17:31:24",
+  "actualizat": "2026-12-02 17:35:57",
   "live": {
     "azi_pv_kwh": 26.39,
     "azi_livrat_kwh": 25.52,
     "azi_din_pv_kwh": 0.87,
-    "azi_din_retea_kwh": 0.72,
-    "azi_consum_kwh": 1.59
+    "azi_din_retea_kwh": 0.73,
+    "azi_consum_kwh": 1.6
   },
   "zile": {
     "2023-06-23": {
@@ -26069,14 +26069,14 @@
       "din_pv_kwh_min": 0.87,
       "din_pv_kwh_max": 0.87,
       "din_pv_kwh_avg": 0.87,
-      "din_retea_kwh_sum": 0.72,
-      "din_retea_kwh_min": 0.72,
-      "din_retea_kwh_max": 0.72,
-      "din_retea_kwh_avg": 0.72,
-      "consum_kwh_sum": 1.59,
-      "consum_kwh_min": 1.59,
-      "consum_kwh_max": 1.59,
-      "consum_kwh_avg": 1.59
+      "din_retea_kwh_sum": 0.73,
+      "din_retea_kwh_min": 0.73,
+      "din_retea_kwh_max": 0.73,
+      "din_retea_kwh_avg": 0.73,
+      "consum_kwh_sum": 1.6,
+      "consum_kwh_min": 1.6,
+      "consum_kwh_max": 1.6,
+      "consum_kwh_avg": 1.6
     }
   },
   "luni": {
@@ -26995,13 +26995,13 @@
       "din_pv_kwh_min": 0.0,
       "din_pv_kwh_max": 0.87,
       "din_pv_kwh_avg": 0.43,
-      "din_retea_kwh_sum": 1.91,
-      "din_retea_kwh_min": 0.72,
+      "din_retea_kwh_sum": 1.92,
+      "din_retea_kwh_min": 0.73,
       "din_retea_kwh_max": 1.19,
-      "din_retea_kwh_avg": 0.95,
-      "consum_kwh_sum": 1.59,
+      "din_retea_kwh_avg": 0.96,
+      "consum_kwh_sum": 1.6,
       "consum_kwh_min": 0.0,
-      "consum_kwh_max": 1.59,
+      "consum_kwh_max": 1.6,
       "consum_kwh_avg": 0.8
     }
   },
@@ -27085,11 +27085,11 @@
       "din_pv_kwh_min": 0.0,
       "din_pv_kwh_max": 26.93,
       "din_pv_kwh_avg": 3.16,
-      "din_retea_kwh_sum": 1733.32,
-      "din_retea_kwh_min": 0.72,
+      "din_retea_kwh_sum": 1733.33,
+      "din_retea_kwh_min": 0.73,
       "din_retea_kwh_max": 53.41,
       "din_retea_kwh_avg": 5.19,
-      "consum_kwh_sum": 2786.22,
+      "consum_kwh_sum": 2786.23,
       "consum_kwh_min": 0.0,
       "consum_kwh_max": 64.86,
       "consum_kwh_avg": 8.34
