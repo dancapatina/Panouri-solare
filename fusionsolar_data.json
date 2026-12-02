@@ -1,11 +1,11 @@
 {
-  "actualizat": "2026-12-02 17:16:03",
+  "actualizat": "2026-12-02 17:21:07",
   "live": {
     "azi_pv_kwh": 26.39,
     "azi_livrat_kwh": 25.52,
     "azi_din_pv_kwh": 0.87,
-    "azi_din_retea_kwh": 0.71,
-    "azi_consum_kwh": 1.58
+    "azi_din_retea_kwh": 0.72,
+    "azi_consum_kwh": 1.59
   },
   "zile": {
     "2023-06-23": {
@@ -26069,14 +26069,14 @@
       "din_pv_kwh_min": 0.87,
       "din_pv_kwh_max": 0.87,
       "din_pv_kwh_avg": 0.87,
-      "din_retea_kwh_sum": 0.71,
-      "din_retea_kwh_min": 0.71,
-      "din_retea_kwh_max": 0.71,
-      "din_retea_kwh_avg": 0.71,
-      "consum_kwh_sum": 1.58,
-      "consum_kwh_min": 1.58,
-      "consum_kwh_max": 1.58,
-      "consum_kwh_avg": 1.58
+      "din_retea_kwh_sum": 0.72,
+      "din_retea_kwh_min": 0.72,
+      "din_retea_kwh_max": 0.72,
+      "din_retea_kwh_avg": 0.72,
+      "consum_kwh_sum": 1.59,
+      "consum_kwh_min": 1.59,
+      "consum_kwh_max": 1.59,
+      "consum_kwh_avg": 1.59
     }
   },
   "luni": {
@@ -26995,14 +26995,14 @@
       "din_pv_kwh_min": 0.0,
       "din_pv_kwh_max": 0.87,
       "din_pv_kwh_avg": 0.43,
-      "din_retea_kwh_sum": 1.9,
-      "din_retea_kwh_min": 0.71,
+      "din_retea_kwh_sum": 1.91,
+      "din_retea_kwh_min": 0.72,
       "din_retea_kwh_max": 1.19,
       "din_retea_kwh_avg": 0.95,
-      "consum_kwh_sum": 1.58,
+      "consum_kwh_sum": 1.59,
       "consum_kwh_min": 0.0,
-      "consum_kwh_max": 1.58,
-      "consum_kwh_avg": 0.79
+      "consum_kwh_max": 1.59,
+      "consum_kwh_avg": 0.8
     }
   },
   "ani": {
@@ -27085,11 +27085,11 @@
       "din_pv_kwh_min": 0.0,
       "din_pv_kwh_max": 26.93,
       "din_pv_kwh_avg": 3.16,
-      "din_retea_kwh_sum": 1733.31,
-      "din_retea_kwh_min": 0.71,
+      "din_retea_kwh_sum": 1733.32,
+      "din_retea_kwh_min": 0.72,
       "din_retea_kwh_max": 53.41,
       "din_retea_kwh_avg": 5.19,
-      "consum_kwh_sum": 2786.21,
+      "consum_kwh_sum": 2786.22,
       "consum_kwh_min": 0.0,
       "consum_kwh_max": 64.86,
       "consum_kwh_avg": 8.34
