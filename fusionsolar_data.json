@@ -1,11 +1,11 @@
 {
-  "actualizat": "2026-12-23 16:46:06",
+  "actualizat": "2026-12-23 16:51:05",
   "live": {
     "azi_pv_kwh": 2.69,
     "azi_livrat_kwh": 1.17,
     "azi_din_pv_kwh": 1.52,
-    "azi_din_retea_kwh": 11.22,
-    "azi_consum_kwh": 12.74
+    "azi_din_retea_kwh": 12.07,
+    "azi_consum_kwh": 13.59
   },
   "zile": {
     "2023-06-23": {
@@ -26465,14 +26465,14 @@
       "din_pv_kwh_min": 1.52,
       "din_pv_kwh_max": 1.52,
       "din_pv_kwh_avg": 1.52,
-      "din_retea_kwh_sum": 11.22,
-      "din_retea_kwh_min": 11.22,
-      "din_retea_kwh_max": 11.22,
-      "din_retea_kwh_avg": 11.22,
-      "consum_kwh_sum": 12.74,
-      "consum_kwh_min": 12.74,
-      "consum_kwh_max": 12.74,
-      "consum_kwh_avg": 12.74
+      "din_retea_kwh_sum": 12.07,
+      "din_retea_kwh_min": 12.07,
+      "din_retea_kwh_max": 12.07,
+      "din_retea_kwh_avg": 12.07,
+      "consum_kwh_sum": 13.59,
+      "consum_kwh_min": 13.59,
+      "consum_kwh_max": 13.59,
+      "consum_kwh_avg": 13.59
     }
   },
   "luni": {
@@ -27391,14 +27391,14 @@
       "din_pv_kwh_min": 0.0,
       "din_pv_kwh_max": 12.44,
       "din_pv_kwh_avg": 1.65,
-      "din_retea_kwh_sum": 99.7,
+      "din_retea_kwh_sum": 100.55,
       "din_retea_kwh_min": 0.42,
       "din_retea_kwh_max": 41.0,
-      "din_retea_kwh_avg": 4.99,
-      "consum_kwh_sum": 131.47,
+      "din_retea_kwh_avg": 5.03,
+      "consum_kwh_sum": 132.32,
       "consum_kwh_min": 0.0,
       "consum_kwh_max": 53.44,
-      "consum_kwh_avg": 6.57
+      "consum_kwh_avg": 6.62
     }
   },
   "ani": {
@@ -27481,14 +27481,14 @@
       "din_pv_kwh_min": 0.0,
       "din_pv_kwh_max": 26.93,
       "din_pv_kwh_avg": 3.09,
-      "din_retea_kwh_sum": 1831.11,
+      "din_retea_kwh_sum": 1831.96,
       "din_retea_kwh_min": 0.42,
       "din_retea_kwh_max": 53.41,
       "din_retea_kwh_avg": 5.2,
-      "consum_kwh_sum": 2916.1,
+      "consum_kwh_sum": 2916.95,
       "consum_kwh_min": 0.0,
       "consum_kwh_max": 64.86,
-      "consum_kwh_avg": 8.28
+      "consum_kwh_avg": 8.29
     }
   }
 }
