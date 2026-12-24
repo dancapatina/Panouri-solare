@@ -1,11 +1,11 @@
 {
-  "actualizat": "2026-12-24 18:21:10",
+  "actualizat": "2026-12-24 18:26:13",
   "live": {
     "azi_pv_kwh": 1.9,
     "azi_livrat_kwh": 0.0,
     "azi_din_pv_kwh": 1.9,
-    "azi_din_retea_kwh": 35.42,
-    "azi_consum_kwh": 37.32
+    "azi_din_retea_kwh": 35.72,
+    "azi_consum_kwh": 37.62
   },
   "zile": {
     "2023-06-23": {
