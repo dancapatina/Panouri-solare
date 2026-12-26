@@ -1,11 +1,11 @@
 {
-  "actualizat": "2026-12-26 20:41:07",
+  "actualizat": "2026-12-26 20:46:13",
   "live": {
     "azi_pv_kwh": 12.39,
     "azi_livrat_kwh": 9.03,
     "azi_din_pv_kwh": 3.36,
-    "azi_din_retea_kwh": 22.92,
-    "azi_consum_kwh": 26.28
+    "azi_din_retea_kwh": 22.93,
+    "azi_consum_kwh": 26.29
   },
   "zile": {
     "2023-06-23": {
@@ -26509,14 +26509,14 @@
       "din_pv_kwh_min": 3.36,
       "din_pv_kwh_max": 3.36,
       "din_pv_kwh_avg": 3.36,
-      "din_retea_kwh_sum": 22.92,
-      "din_retea_kwh_min": 22.92,
-      "din_retea_kwh_max": 22.92,
-      "din_retea_kwh_avg": 22.92,
-      "consum_kwh_sum": 26.28,
-      "consum_kwh_min": 26.28,
-      "consum_kwh_max": 26.28,
-      "consum_kwh_avg": 26.28
+      "din_retea_kwh_sum": 22.93,
+      "din_retea_kwh_min": 22.93,
+      "din_retea_kwh_max": 22.93,
+      "din_retea_kwh_avg": 22.93,
+      "consum_kwh_sum": 26.29,
+      "consum_kwh_min": 26.29,
+      "consum_kwh_max": 26.29,
+      "consum_kwh_avg": 26.29
     }
   },
   "luni": {
@@ -27435,11 +27435,11 @@
       "din_pv_kwh_min": 0.0,
       "din_pv_kwh_max": 12.44,
       "din_pv_kwh_avg": 1.78,
-      "din_retea_kwh_sum": 172.24,
+      "din_retea_kwh_sum": 172.25,
       "din_retea_kwh_min": 0.42,
       "din_retea_kwh_max": 41.0,
       "din_retea_kwh_avg": 7.83,
-      "consum_kwh_sum": 210.31,
+      "consum_kwh_sum": 210.32,
       "consum_kwh_min": 0.0,
       "consum_kwh_max": 53.44,
       "consum_kwh_avg": 9.56
@@ -27525,11 +27525,11 @@
       "din_pv_kwh_min": 0.0,
       "din_pv_kwh_max": 26.93,
       "din_pv_kwh_avg": 3.09,
-      "din_retea_kwh_sum": 1903.65,
+      "din_retea_kwh_sum": 1903.66,
       "din_retea_kwh_min": 0.42,
       "din_retea_kwh_max": 53.41,
       "din_retea_kwh_avg": 5.38,
-      "consum_kwh_sum": 2994.94,
+      "consum_kwh_sum": 2994.95,
       "consum_kwh_min": 0.0,
       "consum_kwh_max": 64.86,
       "consum_kwh_avg": 8.46
