@@ -1,11 +1,11 @@
 {
-  "actualizat": "2027-01-01 20:05:46",
+  "actualizat": "2027-01-01 20:11:06",
   "live": {
     "azi_pv_kwh": 4.77,
     "azi_livrat_kwh": 4.09,
     "azi_din_pv_kwh": 0.68,
-    "azi_din_retea_kwh": 1.07,
-    "azi_consum_kwh": 1.75
+    "azi_din_retea_kwh": 1.09,
+    "azi_consum_kwh": 1.77
   },
   "zile": {
     "2023-06-23": {
@@ -26641,14 +26641,14 @@
       "din_pv_kwh_min": 0.68,
       "din_pv_kwh_max": 0.68,
       "din_pv_kwh_avg": 0.68,
-      "din_retea_kwh_sum": 1.07,
-      "din_retea_kwh_min": 1.07,
-      "din_retea_kwh_max": 1.07,
-      "din_retea_kwh_avg": 1.07,
-      "consum_kwh_sum": 1.75,
-      "consum_kwh_min": 1.75,
-      "consum_kwh_max": 1.75,
-      "consum_kwh_avg": 1.75
+      "din_retea_kwh_sum": 1.09,
+      "din_retea_kwh_min": 1.09,
+      "din_retea_kwh_max": 1.09,
+      "din_retea_kwh_avg": 1.09,
+      "consum_kwh_sum": 1.77,
+      "consum_kwh_min": 1.77,
+      "consum_kwh_max": 1.77,
+      "consum_kwh_avg": 1.77
     }
   },
   "luni": {
@@ -27589,14 +27589,14 @@
       "din_pv_kwh_min": 0.68,
       "din_pv_kwh_max": 0.68,
       "din_pv_kwh_avg": 0.68,
-      "din_retea_kwh_sum": 1.07,
-      "din_retea_kwh_min": 1.07,
-      "din_retea_kwh_max": 1.07,
-      "din_retea_kwh_avg": 1.07,
-      "consum_kwh_sum": 1.75,
-      "consum_kwh_min": 1.75,
-      "consum_kwh_max": 1.75,
-      "consum_kwh_avg": 1.75
+      "din_retea_kwh_sum": 1.09,
+      "din_retea_kwh_min": 1.09,
+      "din_retea_kwh_max": 1.09,
+      "din_retea_kwh_avg": 1.09,
+      "consum_kwh_sum": 1.77,
+      "consum_kwh_min": 1.77,
+      "consum_kwh_max": 1.77,
+      "consum_kwh_avg": 1.77
     }
   },
   "ani": {
@@ -27701,14 +27701,14 @@
       "din_pv_kwh_min": 0.68,
       "din_pv_kwh_max": 0.68,
       "din_pv_kwh_avg": 0.68,
-      "din_retea_kwh_sum": 1.07,
-      "din_retea_kwh_min": 1.07,
-      "din_retea_kwh_max": 1.07,
-      "din_retea_kwh_avg": 1.07,
-      "consum_kwh_sum": 1.75,
-      "consum_kwh_min": 1.75,
-      "consum_kwh_max": 1.75,
-      "consum_kwh_avg": 1.75
+      "din_retea_kwh_sum": 1.09,
+      "din_retea_kwh_min": 1.09,
+      "din_retea_kwh_max": 1.09,
+      "din_retea_kwh_avg": 1.09,
+      "consum_kwh_sum": 1.77,
+      "consum_kwh_min": 1.77,
+      "consum_kwh_max": 1.77,
+      "consum_kwh_avg": 1.77
     }
   }
 }
